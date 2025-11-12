@@ -92,17 +92,7 @@ Contributions are what make the open source community such an amazing place to l
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request.
 
-## Contact
-- [Komal Sangwan](https://github.com/KomalSangwan): Frontend Developer
-   
-   LinkedIn - https://www.linkedin.com/in/komal-sangwan-27a054208/
-- [Riya Chaudhary](https://github.com/RiyaGit06): Backend Developer
-    
-    LinkedIn - https://www.linkedin.com/in/riya-chaudhary-a13884216/
-- [Srishti Gupta](https://github.com/Srishti20022): Backend Developer
-    
-    LinkedIn - https://www.linkedin.com/in/srishti-gupta-7250b8203/
-    
+
 ## Acknowledgements
 
 * [CRIO PROJECTS](https://www.crio.do/projects/)
